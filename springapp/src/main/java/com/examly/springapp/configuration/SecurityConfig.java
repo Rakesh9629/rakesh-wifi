@@ -118,6 +118,7 @@ public class SecurityConfig {
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration cfg = new CorsConfiguration();
         cfg.setAllowedOrigins(List.of(
+            
             "https://8081-fddecedccde329052728bccfaccecftwo.premiumproject.examly.io",
             "http://localhost:3000"
         ));
@@ -131,3 +132,5 @@ public class SecurityConfig {
     }
     
 }
+// setAllowedOriginPatterns().
+// cfg.setAllowedOrigins
