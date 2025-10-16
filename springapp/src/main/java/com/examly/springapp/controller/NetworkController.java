@@ -22,7 +22,7 @@ public class NetworkController {
     @PostMapping("/addNetwork")
     public ResponseEntity<Network> addNetwork(@RequestBody Network network) {
         Network savedNetwork = networkService.saveNetwork(network);
-        return ResponseEntity.status(HttpStatus.CREATED).body(savedNetwork);
+        return ResponseEntity.ok(savedNetwork);
     }
 
    
@@ -32,8 +32,8 @@ public class NetworkController {
     }
 
    
-    @GetMapping("/byType/{type}")
-    public ResponseEntity<List<Network>> getNetworksByType(@PathVariable String type) {
+    @GetMapping("/byType")
+    public ResponseEntity<List<Network>> getNetworksByType(@RequestParam String type) {
         return ResponseEntity.ok(networkService.getNetworksByType(type));
     }
 
@@ -47,6 +47,6 @@ public class NetworkController {
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> deleteNetwork(@PathVariable Long id) {
         networkService.deleteNetwork(id);
-        return ResponseEntity.noContent().build(); // 204 No Content
+        return ResponseEntity.ok().build(); // 204 No Content
     }
 }
