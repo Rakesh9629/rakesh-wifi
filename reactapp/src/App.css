@@ -1,128 +1,42 @@
-/* Global Styles */
-body {
-  margin: 0;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #1f1c2c, #928dab);
-  color: #fff;
-}
-
-/* App Layout */
-.app-container {
-  max-width: 900px;
-  margin: auto;
-  padding: 30px;
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
   text-align: center;
 }
 
-.app-title {
-  font-size: 2.5rem;
-  margin-bottom: 20px;
-  color: #00e6ff;
-  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
 }
 
-/* Form */
-.network-form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  justify-content: center;
-  margin-bottom: 20px;
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
-.network-form input,
-.network-form select {
-  padding: 10px;
-  border-radius: 8px;
-  border: none;
-  outline: none;
-  flex: 1;
-  min-width: 120px;
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
 }
 
-.network-form button {
-  background: #00e6ff;
-  border: none;
-  border-radius: 8px;
-  padding: 10px 20px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: 0.3s;
+.card {
+  padding: 2em;
 }
 
-.network-form button:hover {
-  background: #008fb3;
-  color: #fff;
-}
-
-/* Filters */
-.filters {
-  margin: 20px 0;
-}
-
-.filters button {
-  background: #444;
-  border: none;
-  padding: 10px 15px;
-  border-radius: 6px;
-  margin: 5px;
-  cursor: pointer;
-  color: white;
-  transition: 0.3s;
-}
-
-.filters button:hover,
-.filters button.active {
-  background: #00e6ff;
-  color: #000;
-  font-weight: bold;
-}
-
-/* Network List */
-.network-list {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-}
-
-.network-item {
-  background: rgba(255, 255, 255, 0.1);
-  padding: 20px;
-  border-radius: 12px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  transition: 0.3s;
-}
-
-.network-item:hover {
-  transform: scale(1.02);
-  background: rgba(0, 230, 255, 0.1);
-}
-
-.network-item h3 {
-  margin: 0 0 5px;
-  color: #00e6ff;
-}
-
-.delete-btn {
-  background: #ff4b5c;
-  border: none;
-  padding: 10px 15px;
-  border-radius: 8px;
-  cursor: pointer;
-  color: #fff;
-  font-weight: bold;
-  transition: 0.3s;
-}
-
-.delete-btn:hover {
-  background: #b3001b;
-}
-
-/* Empty state */
-.empty-msg {
-  font-size: 1.2rem;
-  margin-top: 20px;
-  color: #ccc;
+.read-the-docs {
+  color: #888;
 }

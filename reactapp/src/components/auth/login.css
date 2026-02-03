@@ -1,0 +1,115 @@
+/* Page background */
+body {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login card container */
+.login-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.18);
+  padding: 40px 35px;
+  max-width: 400px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+.login-card h3 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.7rem;
+  margin-bottom: 40px;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+  color: #1e3c72;
+}
+
+/* Form group for consistent spacing */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 25px; /* more space between fields */
+}
+
+/* Labels */
+label {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 8px; /* space between label and input */
+  color: #333333;
+}
+
+/* Input fields */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 12px 15px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  height: 45px;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #1e3c72;
+  box-shadow: 0 0 8px rgba(30, 60, 114, 0.3);
+}
+
+/* Login button */
+.btn-primary {
+  background-color: #1e3c72;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  height: 45px;
+}
+
+.btn-primary:hover {
+  background-color: #2a5298;
+  box-shadow: 0 6px 20px rgba(42, 82, 152, 0.3);
+}
+
+/* Error alerts */
+.alert {
+  border-radius: 8px;
+  font-size: 0.9rem;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Footer text */
+p.text-center {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 20px;
+}
+
+p.text-center a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+p.text-center a:hover {
+  text-decoration: underline;
+}

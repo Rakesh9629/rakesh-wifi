@@ -2,47 +2,55 @@ package com.examly.springapp.model;
 
 
 import jakarta.persistence.*;
+import lombok.Data;
 
+import java.time.LocalDateTime;
+
+@Data
 @Entity
+@Table(name = "networks")
 public class Network {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+@Id
+@GeneratedValue(strategy = GenerationType.IDENTITY)
+private Long id;
 
-    private String networkName;
-    private String ssid;
-    private String type;
-    private int signalStrength;
-    private int maxDevices;
+private String ssid;
 
-    // Constructors
-    public Network() {}
+@Enumerated(EnumType.STRING)
+private SecurityType securityType;
 
-    public Network(String networkName, String ssid, String type, int signalStrength, int maxDevices) {
-        this.networkName = networkName;
-        this.ssid = ssid;
-        this.type = type;
-        this.signalStrength = signalStrength;
-        this.maxDevices = maxDevices;
-    }
+private String password;
 
-    // Getters and Setters
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
+@Column(name = "channel_number")
+private Integer channel;
 
-    public String getNetworkName() { return networkName; }
-    public void setNetworkName(String networkName) { this.networkName = networkName; }
+@Column(name = "max_devices")
+private Integer maxDevices = 50;
 
-    public String getSsid() { return ssid; }
-    public void setSsid(String ssid) { this.ssid = ssid; }
+@Column(name = "session_timeout")
+private Integer sessionTimeout = 3600;
 
-    public String getType() { return type; }
-    public void setType(String type) { this.type = type; }
+@Column(name = "connected_devices")
+private Integer connectedDevices = 0;
 
-    public int getSignalStrength() { return signalStrength; }
-    public void setSignalStrength(int signalStrength) { this.signalStrength = signalStrength; }
+@Column(name = "created_at")
+private LocalDateTime createdAt = LocalDateTime.now();
 
-    public int getMaxDevices() { return maxDevices; }
-    public void setMaxDevices(int maxDevices) { this.maxDevices = maxDevices; }
+@Column(name = "is_active")
+private boolean isActive = true;
+
+@Column(name = "is_hidden")
+private boolean isHidden = false;
+
+private String status = "Active";
+
+@Column(name = "network_name")
+private String networkName;
+
+@Column(name = "vlan_id")
+private Integer vlanId;
+
+public enum SecurityType { OPEN, WEP, WPA, WPA2, WPA3, ENTERPRISE }
+
 }

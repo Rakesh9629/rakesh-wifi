@@ -1,0 +1,180 @@
+/* Page background */
+body {
+  font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff7e5f 0%, #feb47b 100%);
+}
+
+/* Register card container */
+.register-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  padding: 50px 35px; /* extra top padding for better centering */
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Titles */
+.register-card h3 {
+  color: #333333;
+  font-weight: 600;
+  margin-bottom: 40px; /* more space below title */
+  text-align: center;
+}
+
+/* Form groups */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 25px; /* extra space below input fields */
+}
+
+/* Labels */
+label {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 10px; /* extra spacing between label and input */
+  color: #333333;
+}
+
+/* Inputs and selects */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 12px 15px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  height: 50px; /* taller inputs for vertical centering */
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center; /* vertical center text */
+}
+
+.form-control:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #ff7e5f;
+  box-shadow: 0 0 8px rgba(255, 126, 95, 0.3);
+  padding-left: 15px; /* maintain padding inside */
+}
+
+/* Two-column layout */
+.row {
+  display: flex;
+  gap: 20px; /* horizontal space between two columns */
+}
+
+.row .col-md-6 {
+  flex: 1; /* both columns take equal width */
+}
+
+/* Button */
+.btn-success {
+  border-radius: 10px;
+  padding: 12px 15px;
+  font-weight: 500;
+  width: 100%;
+  transition: all 0.3s ease;
+  height: 50px;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+.btn-success:hover {
+  background-color: #e06b53;
+  box-shadow: 0 8px 20px rgba(224, 107, 83, 0.4);
+}
+
+/* Alerts */
+.alert {
+  border-radius: 10px;
+  font-size: 0.9rem;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Footer link */
+p.text-center a {
+  color: #e06b53;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+p.text-center a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .register-card {
+    padding: 25px 20px;
+    width: 90%;
+  }
+  .row {
+    flex-direction: column; /* stack columns vertically on mobile */
+  }
+}
+/* Labels */
+label {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 15px; /* increase spacing between label and input */
+  color: #333333;
+}
+
+/* Inputs and selects */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 12px 15px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  height: 50px; /* taller input for better spacing */
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center; /* vertically center text inside input */
+  margin-bottom: 25px; /* space below input before next field */
+}
+
+/* Labels */
+label {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 8px; /* small space between label and input */
+  color: #333333;
+  display: block; /* ensure label takes full width */
+}
+
+/* Inputs and selects */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 12px 15px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  height: 50px; /* taller input box */
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center; /* vertically center text */
+  margin-bottom: 20px; /* space below input box before next field */
+}
