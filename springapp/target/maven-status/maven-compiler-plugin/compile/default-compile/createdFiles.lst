@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 com\examly\springapp\model\NetworkSession.class
 com\examly\springapp\controller\MonitoringController.class
 com\examly\springapp\model\AccessPoint$Status.class
@@ -55,3 +56,10 @@ com\examly\springapp\repository\AccessPointRepository.class
 com\examly\springapp\repository\NetworkSessionRepository.class
 com\examly\springapp\configuration\SecurityConfig.class
 com\examly\springapp\model\User.class
+=======
+com/examly/springapp/SpringappApplication.class
+com/examly/springapp/configuration/CorsConfiguration.class
+com/examly/springapp/configuration/JWTUtil.class
+com/examly/springapp/configuration/SecurityConfig.class
+com/examly/springapp/configuration/TestSecurityConfig.class
+>>>>>>> 11c67140ea7d73452a73773b9f18b997b3b2761f
