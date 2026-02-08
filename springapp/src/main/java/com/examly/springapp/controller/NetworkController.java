@@ -24,19 +24,11 @@ public class NetworkController {
         }});
     }
 
-<<<<<<< HEAD
     @GetMapping("/{id}")
     public ResponseEntity<Network> getNetworkById(@PathVariable Long id) {
         return networkRepository.findById(id)
                 .map(ResponseEntity::ok)
                 .orElse(ResponseEntity.notFound().build());
-=======
-    
-    @PostMapping("/addNetwork")
-    public ResponseEntity<Network> addNetwork(@RequestBody Network network) {
-        Network savedNetwork = networkService.saveNetwork(network);
-        return ResponseEntity.ok(savedNetwork);
->>>>>>> 11c67140ea7d73452a73773b9f18b997b3b2761f
     }
 
     @PostMapping
@@ -65,7 +57,6 @@ public class NetworkController {
         }
     }
 
-<<<<<<< HEAD
     @PutMapping("/{id}")
     public ResponseEntity<Network> updateNetwork(@PathVariable Long id, @RequestBody Network updated) {
         return networkRepository.findById(id)
@@ -77,25 +68,14 @@ public class NetworkController {
                     return ResponseEntity.ok(networkRepository.save(existing));
                 })
                 .orElse(ResponseEntity.notFound().build());
-=======
-   
-    @GetMapping("/byType")
-    public ResponseEntity<List<Network>> getNetworksByType(@RequestParam String type) {
-        return ResponseEntity.ok(networkService.getNetworksByType(type));
->>>>>>> 11c67140ea7d73452a73773b9f18b997b3b2761f
     }
 
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> deleteNetwork(@PathVariable Long id) {
-<<<<<<< HEAD
         if (!networkRepository.existsById(id))
             return ResponseEntity.notFound().build();
         networkRepository.deleteById(id);
         return ResponseEntity.noContent().build();
-=======
-        networkService.deleteNetwork(id);
-        return ResponseEntity.ok().build(); // 204 No Content
->>>>>>> 11c67140ea7d73452a73773b9f18b997b3b2761f
     }
 
     @GetMapping("/active")
